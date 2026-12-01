@@ -5,10 +5,11 @@ C++ 持有核心运行时状态与规则，蓝图负责关卡编排、表现与�
 
 | 快速入口 | 链接 |
 |---|---|
-| Windows Shipping 试玩包 | <!-- 在这里粘贴试玩包下载链接 --> 待补直达链接 |
-| 实机 + 技术拆解视频 | <!-- 在这里粘贴视频链接 --> 待补直达链接 |
+| Windows Shipping 试玩包（百度网盘，提取码 `0zf0`） | https://pan.baidu.com/s/12hnElr7SqHe7kj6kg3rvQQ?pwd=0zf0 |
+| 技术讲解视频（Bilibili） | https://b23.tv/oXTChwN |
+| 完整实机流程视频（Bilibili） | https://b23.tv/VfyjH8I |
+| 完整技术文档 | https://docs.qq.com/pdf/DTmRUUGF3RnNTekJV |
 | 武器系统独立插件 | https://github.com/A1ex-F11/UEWeaponKit |
-| 完整技术文档 | 见仓库 `Docs/`（开发阶段、调用链、回归方法、源码入口） |
 
 ## 量化成果
 
