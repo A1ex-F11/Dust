@@ -5,7 +5,7 @@ C++ 持有核心运行时状态与规则，蓝图负责关卡编排、表现与�
 
 | 快速入口 | 链接 |
 |---|---|
-| Windows Shipping 试玩包（百度网盘，提取码 `0zf0`） | https://pan.baidu.com/s/12hnElr7SqHe7kj6kg3rvQQ?pwd=0zf0 |
+| Windows Shipping 试玩包（百度网盘，提取码 `ouvh`） | https://pan.baidu.com/s/1ncpKmJj749WZti2iJj5jOg?pwd=ouvh |
 | 技术讲解视频（Bilibili） | https://b23.tv/oXTChwN |
 | 完整实机流程视频（Bilibili） | https://b23.tv/VfyjH8I |
 | 完整技术文档 | https://docs.qq.com/pdf/DTmRUUGF3RnNTekJV |
